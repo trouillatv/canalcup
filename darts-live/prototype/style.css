@@ -42,7 +42,8 @@ button.main { background: var(--mint); border-color: var(--mint); color: #06231f
 .score.on { border-color: var(--amber); }
 .score b { display: block; font: 700 58px/1 var(--display); font-variant-numeric: tabular-nums; }
 .score > span { font-size: 15px; font-weight: 600; }
-.score .scene { position: absolute; inset: 0 0 0 auto; width: 52%; height: 100%; }
+.score .scene { position: absolute; inset: 0 0 0 auto; width: 46%; height: 100%; }
+.score.film b { font-size: 46px; }
 .facts { display: grid; align-content: center; gap: 2px; font-size: 15px; }
 .facts b { display: inline; font-size: 24px; }
 .stage { position: relative; display: grid; place-items: center; min-height: 0; }
